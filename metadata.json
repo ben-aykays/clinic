@@ -1,0 +1,7 @@
+{
+  "name": "PhysioCare Karachi - Professional Physiotherapy & Chiropractic",
+  "description": "A conversion-focused, mobile-first healthcare website for a physiotherapy and chiropractic clinic in Karachi, optimized for local SEO and medical trust.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
